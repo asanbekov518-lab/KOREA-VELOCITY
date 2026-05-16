@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+
+< class="dark" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&amp;family=Geist:wght@400;500&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(26, 28, 28, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .neon-glow {
+            box-shadow: 0 0 15px rgba(0, 218, 243, 0.3);
+        }
+        .neon-border-top {
+            border-top: 1px solid rgba(0, 218, 243, 0.4);
+        }
+        body {
+            background-color: #121414;
+            color: #e2e2e2;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-low": "#1a1c1c",
+                      "primary-fixed-dim": "#c6c6c6",
+                      "on-tertiary": "#00363d",
+                      "on-secondary-container": "#b7b5b4",
+                      "surface-tint": "#c6c6c6",
+                      "on-secondary-fixed-variant": "#474746",
+                      "primary-fixed": "#e2e2e2",
+                      "surface-container-lowest": "#0c0f0f",
+                      "surface-container-high": "#282a2b",
+                      "error-container": "#93000a",
+                      "tertiary-fixed": "#9cf0ff",
+                      "on-secondary": "#313030",
+                      "secondary-fixed-dim": "#c8c6c5",
+                      "surface-container": "#1e2020",
+                      "tertiary": "#00daf3",
+                      "on-tertiary-container": "#008191",
+                      "secondary": "#c8c6c5",
+                      "inverse-on-surface": "#2f3131",
+                      "inverse-surface": "#e2e2e2",
+                      "surface-bright": "#37393a",
+                      "inverse-primary": "#5e5e5e",
+                      "on-error": "#690005",
+                      "tertiary-fixed-dim": "#00daf3",
+                      "on-primary": "#303030",
+                      "primary-container": "#000000",
+                      "surface": "#121414",
+                      "on-tertiary-fixed-variant": "#004f58",
+                      "outline-variant": "#4c4546",
+                      "outline": "#988e90",
+                      "on-primary-fixed-variant": "#474747",
+                      "on-error-container": "#ffdad6",
+                      "on-tertiary-fixed": "#001f24",
+                      "surface-variant": "#333535",
+                      "primary": "#c6c6c6",
+                      "error": "#ffb4ab",
+                      "surface-dim": "#121414",
+                      "on-surface": "#e2e2e2",
+                      "tertiary-container": "#000000",
+                      "surface-container-highest": "#333535",
+                      "on-primary-fixed": "#1b1b1b",
+                      "background": "#121414",
+                      "secondary-container": "#474746",
+                      "on-surface-variant": "#cfc4c5",
+                      "secondary-fixed": "#e5e2e1",
+                      "on-secondary-fixed": "#1c1b1b",
+                      "on-background": "#e2e2e2",
+                      "on-primary-container": "#757575"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "margin-desktop": "64px",
+                      "container-max": "1440px",
+                      "margin-mobile": "24px",
+                      "unit": "8px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "display-lg-mobile": ["Sora"],
+                      "label-sm": ["Geist"],
+                      "display-lg": ["Sora"],
+                      "body-md": ["Geist"],
+                      "headline-lg-mobile": ["Sora"],
+                      "headline-lg": ["Sora"]
+              },
+              "fontSize": {
+                      "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                      "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400"}],
+                      "headline-lg-mobile": ["24px", {"lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "600"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+      </script>
+</head>
+< class="selection:bg-tertiary selection:text-on-tertiary">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl dark:bg-surface/80 border-b border-white/10 shadow-[0_0_15px_rgba(0,218,243,0.1)]">
+<div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-unit max-w-container-max mx-auto">
+<div class="flex items-center gap-4">
+<img alt="KOREA VELOCITY" class="h-10 w-10 object-contain" src="data:image/png;base64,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"/>
+<span class="font-display-lg text-headline-lg-mobile md:text-headline-lg font-bold tracking-tighter text-on-surface">KOREA VELOCITY</span>
+</div>
+<nav class="hidden md:flex gap-gutter items-center">
+<a class="font-body-md text-body-md text-tertiary border-b border-tertiary transition-all duration-300" href="#">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-all duration-300" href="#about">About</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-all duration-300" href="#fleet">Fleet</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-all duration-300" href="#steps">Process</a>
+</nav>
+<button class="bg-tertiary text-on-tertiary px-6 py-2 font-label-sm text-label-sm font-bold tracking-widest rounded-lg hover:brightness-110 transition-all duration-300">TRACK SHIPMENT</button>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent z-10"></div>
+<img alt="Hero Car" class="w-full h-full object-cover grayscale-[0.5]" data-alt="A side-profile shot of a sleek, matte black high-performance Korean sedan, likely a Genesis, illuminated by sharp neon blue streaks in a dark, ultra-modern underground parking structure. The lighting creates a high-contrast, cinematic atmosphere that feels premium and technologically advanced, with reflections of blue light dancing on the polished paint surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD61KlDnF0ya3m-6MhKN9xjP8SZ1-7NI2m5xjFaDUPbmiSQvCpMhfNybXbTfNU6Oz0Rsyej_o7Oaurm0vTxws0Qch8-jiRa0_X8jQW64PKhRnRBDvq0cF3CT3nY1mZW7F8TvftnBpO16NLcZHI_VPqyKj1SKGAA8XhzJWekzze0g38prrj8LDIqkoucERfjLZYGLXx6Kp49iUt9MhIl3Wtr4F6_fxFN4_eev8g4WvjNUHPXjNgUoybKNpx1uo0aecjy31POtP9aaCg"/>
+</div>
+<div class="relative z-20 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop w-full">
+<div class="max-w-2xl">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-8 leading-tight">Доставка авто из Кореи в Кыргызстан</h1>
+<div class="flex flex-wrap gap-gutter">
+<button class="bg-tertiary text-on-tertiary px-8 py-4 font-label-sm text-label-sm font-bold rounded-lg neon-glow hover:scale-105 transition-all">КАТАЛОГ АВТО</button>
+<button class="bg-transparent border border-tertiary text-tertiary px-8 py-4 font-label-sm text-label-sm font-bold rounded-lg hover:bg-tertiary/10 transition-all">ОСТАВИТЬ ЗАЯВКУ</button>
+<button class="bg-transparent border border-white/20 text-white px-8 py-4 font-label-sm text-label-sm font-bold rounded-lg hover:border-white/40 transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">chat_bubble</span> СВЯЗАТЬСЯ
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-24 bg-surface-container-lowest" id="about">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid md:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-display-lg text-headline-lg text-tertiary mb-6">Premium Logistics Excellence</h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed mb-8">
+                        Мы специализируемся на безопасной и быстрой транспортировке премиальных автомобилей из Южной Кореи в Кыргызстан. Наша миссия — обеспечить сервис уровня «стелс-люкс», где каждая деталь логистической цепочки отточена до совершенства. Ваше доверие — наш главный актив.
+                    </p>
+<div class="flex gap-12">
+<div>
+<div class="font-display-lg text-headline-lg text-on-surface font-bold">14</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Дней доставка</div>
+</div>
+<div>
+<div class="font-display-lg text-headline-lg text-on-surface font-bold">100%</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Страхование</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="glass-panel p-1 rounded-xl">
+<img alt="Detail 1" class="rounded-lg h-64 w-full object-cover" data-alt="A macro close-up of a carbon fiber weave on a high-end automobile, with deep shadows and a singular neon blue light source highlighting the intricate texture. The aesthetic is industrial yet luxurious, emphasizing high-performance engineering and premium materials." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsk-FH4luTUEc1TkSxxRYjSB4Q9wMdexXuXE61DbNWZeGRayjxGY61AGnF1-wyUbmAbvaCeFaqzahIyHjCVv5reIbCqlIGSI075VNp3iE3rVCZwS4LO11Fegg8rGlmf91AJJi-K1J_403GM5XlSOWHQJECOacm-hOxjSk5W-fxVgALsuZrAfZDIO2i-fGUgK6YVtJvzDlxsQzT70TMq4PwoUnJHhTqgxOZY2fD-ZrR6ZylrXYIQXtqlR5a5gku9K63jIs8ziE8dIA"/>
+</div>
+<div class="glass-panel p-1 rounded-xl mt-8">
+<img alt="Detail 2" class="rounded-lg h-64 w-full object-cover" data-alt="A sleek automotive headlight of a modern electric car glowing with a distinct LED signature in a dark environment. The cold blue tones and sharp geometric lines convey a sense of cutting-edge technology and precision engineering." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAS3BI8D4uN7924WDQBSe0KDySdre0zKcG9jxyjiv1tRwVLLcfMLUzn0TlIdiDbfCExy7SYUAlI6V96gLY8t86xeCYgmwA4EfmfZ5b4EKFVsCaTeDS1TiannohkHyEQbTWUveCIse7gbhGIY2gMfnXGyQwuqfTiyO65cNbDBVr4jABF2B2mKRoHt02PSn-ZAxuCtXP7JqHfRGEtZ0v6GOUNzafRfNK0NzzCQZ_xC3a7nMocl9bmN9clQ9YTEtDl_RZyHPr0Io7PXA0"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Car Cards Section (Fleet) -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="fleet">
+<h2 class="font-display-lg text-headline-lg text-on-surface text-center mb-16 uppercase tracking-[0.2em]">Our Exclusive Fleet</h2>
+<div class="grid md:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="glass-panel group hover:border-tertiary/50 transition-all duration-500 overflow-hidden">
+<div class="relative h-64 overflow-hidden">
+<img alt="Genesis G90" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A high-performance Korean executive sedan in a deep charcoal gray finish, parked in a minimalist showroom with floor-to-ceiling glass. The lighting is soft and ambient, with a focused neon blue accent line along the floor, creating a futuristic, high-end commercial aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfWgoe-V8EXDO3zNfIFNtl7OQpWGQnhxai7NxzdRJu_KBVyC3K3FzzXSTmfqM4X_2lJSqSlZOwrnNVBUGralVMIW7ZIBG-1eYDSW8ra-Sb362b6XDvfEhqTyNq7tS3gathl0v2bMbn8uuquN85yNEel7mEBPpCKyfLbtGv1Nki1CVNc2WmQCWQMpRB8wOUtQcTSp5K8-GMlc0-JVMDib4rdVeig8DKUdxT0ExHQTrcDtU_spQ-JHTZ_KUJGRDI5br5NrpFtFlVoaU"/>
+<div class="absolute top-4 right-4 glass-panel px-3 py-1 text-tertiary font-label-sm text-label-sm">NEW ENTRY</div>
+</div>
+<div class="p-8">
+<h3 class="font-display-lg text-headline-lg-mobile text-on-surface mb-2">Genesis G90</h3>
+<div class="flex justify-between items-end mb-6">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Starting From</span>
+<span class="font-display-lg text-headline-lg-mobile text-tertiary font-bold">$78,400</span>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-8 text-on-surface-variant font-label-sm text-label-sm border-t border-white/5 pt-4">
+<div class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px]">speed</span> 415 HP</div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px]">settings_input_component</span> AWD</div>
+</div>
+<button class="w-full py-4 border border-white/10 hover:border-tertiary hover:text-tertiary transition-all font-label-sm text-label-sm font-bold uppercase tracking-widest">View Specs</button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="glass-panel group hover:border-tertiary/50 transition-all duration-500 overflow-hidden">
+<div class="relative h-64 overflow-hidden">
+<img alt="Kia EV9" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A modern electric Korean SUV shown from a low angle, highlighting its bold front grille and sleek LED lighting. The car is set against a dark, rainy urban backdrop with neon blue reflections on the pavement, evoking a moody, high-tech vibe." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoE6ZHayzHk_ngWH0Fxuws9Ed4ND0WeYU3Ah56LIxH-GMWn_CAW3VxHdogFHSBhFYyUb2f1GPKQ9DqSv9z-tiaFYEZo7_5NdZOz0xaVYyhXyzTv-Rx4oIzTqkOGZlpGb4uMgQm2TNzKfpM0BR0GyfGaIciWqOFP8W0rjY8OjmrvlUGRlSyO_QyFEScMEuYxd25cPrJ-3wu0OBsPSedUP0K9VKjGnaXjHoq1NyzhJgzNFlmtKqpKuDybUQuhtXVA-rMai9SzsgqHsA"/>
+</div>
+<div class="p-8">
+<h3 class="font-display-lg text-headline-lg-mobile text-on-surface mb-2">Kia EV9 GT</h3>
+<div class="flex justify-between items-end mb-6">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Starting From</span>
+<span class="font-display-lg text-headline-lg-mobile text-tertiary font-bold">$64,200</span>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-8 text-on-surface-variant font-label-sm text-label-sm border-t border-white/5 pt-4">
+<div class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px]">battery_charging_full</span> 540 KM</div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px]">bolt</span> Electric</div>
+</div>
+<button class="w-full py-4 border border-white/10 hover:border-tertiary hover:text-tertiary transition-all font-label-sm text-label-sm font-bold uppercase tracking-widest">View Specs</button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="glass-panel group hover:border-tertiary/50 transition-all duration-500 overflow-hidden">
+<div class="relative h-64 overflow-hidden">
+<img alt="Hyundai Ioniq 6" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A white luxury sedan reflecting cold blue neon lights, positioned in a high-tech loading bay. The composition is clean and minimalist, emphasizing the pristine condition and high-end nature of the delivery service. The aesthetic is extremely polished and modern." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZZmkQm2a3VFrzIqYdiIxmRHgKJj6AkbXUGmFN9N1VnbXqQefO0kbQ__QJDhH6BfOcFKl9mimFv12bnkikJlyK7ZwebkHgYwnwDDtVfvbYk0t8-Cb-0NKDVuV9WC2FOhciSnG40Co6HhAuO0_P462UazPkMEYp8OiAuiw0D9GFiJ5_rqksAqykbmqxalxHERfvkZXLCuXHSy7Qxznk-Qsi2SAuodQKrs0U9dBwQYOz2lDl9AcrCc6cy9av3RLrzkB3JlV7XSBD1II"/>
+</div>
+<div class="p-8">
+<h3 class="font-display-lg text-headline-lg-mobile text-on-surface mb-2">Hyundai Ioniq 6</h3>
+<div class="flex justify-between items-end mb-6">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase">Starting From</span>
+<span class="font-display-lg text-headline-lg-mobile text-tertiary font-bold">$51,900</span>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-8 text-on-surface-variant font-label-sm text-label-sm border-t border-white/5 pt-4">
+<div class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px]">eco</span> Aerodynamic</div>
+<div class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px]">timer</span> 0-100 in 5s</div>
+</div>
+<button class="w-full py-4 border border-white/10 hover:border-tertiary hover:text-tertiary transition-all font-label-sm text-label-sm font-bold uppercase tracking-widest">View Specs</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Delivery Steps -->
+<section class="py-24 bg-surface-container-low" id="steps">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-display-lg text-headline-lg text-on-surface">Logistics Protocol</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4">Шесть этапов к вашему новому автомобилю</p>
+</div>
+<div class="relative">
+<!-- Vertical Line (Desktop only) -->
+<div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-[1px] bg-white/10 -translate-x-1/2"></div>
+<div class="space-y-12">
+<!-- Step 1 -->
+<div class="flex flex-col md:flex-row items-center gap-8 md:gap-0">
+<div class="md:w-1/2 md:pr-16 text-right order-2 md:order-1">
+<h4 class="font-display-lg text-headline-lg-mobile text-tertiary">Selection</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Подбор автомобиля по вашим параметрам из закрытых аукционов Кореи.</p>
+</div>
+<div class="relative z-10 w-12 h-12 glass-panel rounded-full flex items-center justify-center neon-glow border-tertiary order-1 md:order-2">
+<span class="material-symbols-outlined text-tertiary" data-weight="fill">search</span>
+</div>
+<div class="md:w-1/2 md:pl-16 order-3"></div>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col md:flex-row items-center gap-8 md:gap-0">
+<div class="md:w-1/2 md:pr-16 order-3 md:order-1"></div>
+<div class="relative z-10 w-12 h-12 glass-panel rounded-full flex items-center justify-center neon-glow border-tertiary order-1 md:order-2">
+<span class="material-symbols-outlined text-tertiary" data-weight="fill">description</span>
+</div>
+<div class="md:w-1/2 md:pl-16 text-left order-2 md:order-3">
+<h4 class="font-display-lg text-headline-lg-mobile text-tertiary">Contract</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Заключение официального договора с гарантией юридической чистоты.</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col md:flex-row items-center gap-8 md:gap-0">
+<div class="md:w-1/2 md:pr-16 text-right order-2 md:order-1">
+<h4 class="font-display-lg text-headline-lg-mobile text-tertiary">Purchase</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Выкуп авто и подготовка к транспортировке из порта Пусан или Инчхон.</p>
+</div>
+<div class="relative z-10 w-12 h-12 glass-panel rounded-full flex items-center justify-center neon-glow border-tertiary order-1 md:order-2">
+<span class="material-symbols-outlined text-tertiary" data-weight="fill">payments</span>
+</div>
+<div class="md:w-1/2 md:pl-16 order-3"></div>
+</div>
+<!-- Step 4 -->
+<div class="flex flex-col md:flex-row items-center gap-8 md:gap-0">
+<div class="md:w-1/2 md:pr-16 order-3 md:order-1"></div>
+<div class="relative z-10 w-12 h-12 glass-panel rounded-full flex items-center justify-center neon-glow border-tertiary order-1 md:order-2">
+<span class="material-symbols-outlined text-tertiary" data-weight="fill">sailing</span>
+</div>
+<div class="md:w-1/2 md:pl-16 text-left order-2 md:order-3">
+<h4 class="font-display-lg text-headline-lg-mobile text-tertiary">Shipping</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Международная перевозка в специализированных контейнерах.</p>
+</div>
+</div>
+<!-- Step 5 -->
+<div class="flex flex-col md:flex-row items-center gap-8 md:gap-0">
+<div class="md:w-1/2 md:pr-16 text-right order-2 md:order-1">
+<h4 class="font-display-lg text-headline-lg-mobile text-tertiary">Customs</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Полное таможенное сопровождение в Кыргызстане (Бишкек).</p>
+</div>
+<div class="relative z-10 w-12 h-12 glass-panel rounded-full flex items-center justify-center neon-glow border-tertiary order-1 md:order-2">
+<span class="material-symbols-outlined text-tertiary" data-weight="fill">gavel</span>
+</div>
+<div class="md:w-1/2 md:pl-16 order-3"></div>
+</div>
+<!-- Step 6 -->
+<div class="flex flex-col md:flex-row items-center gap-8 md:gap-0">
+<div class="md:w-1/2 md:pr-16 order-3 md:order-1"></div>
+<div class="relative z-10 w-12 h-12 glass-panel rounded-full flex items-center justify-center neon-glow border-tertiary order-1 md:order-2">
+<span class="material-symbols-outlined text-tertiary" data-weight="fill">key</span>
+</div>
+<div class="md:w-1/2 md:pl-16 text-left order-2 md:order-3">
+<h4 class="font-display-lg text-headline-lg-mobile text-tertiary">Handover</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Передача ключей и документов новому владельцу. Миссия выполнена.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Advantages -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="grid md:grid-cols-3 gap-12">
+<div class="text-center">
+<span class="material-symbols-outlined text-tertiary text-[48px] mb-6">bolt</span>
+<h3 class="font-display-lg text-headline-lg-mobile text-on-surface mb-4">Extreme Speed</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Оптимизированные маршруты позволяют сократить время доставки до минимума.</p>
+</div>
+<div class="text-center">
+<span class="material-symbols-outlined text-tertiary text-[48px] mb-6">verified_user</span>
+<h3 class="font-display-lg text-headline-lg-mobile text-on-surface mb-4">Total Security</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Полное страхование груза и GPS-мониторинг на каждом километре пути.</p>
+</div>
+<div class="text-center">
+<span class="material-symbols-outlined text-tertiary text-[48px] mb-6">visibility</span>
+<h3 class="font-display-lg text-headline-lg-mobile text-on-surface mb-4">Full Transparency</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Отсутствие скрытых комиссий и подробный фотоотчет на всех этапах.</p>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-24 bg-surface-container-highest/20">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<h2 class="font-display-lg text-headline-lg text-on-surface text-center mb-16 uppercase tracking-[0.1em]">Client Insights</h2>
+<div class="grid md:grid-cols-2 gap-gutter">
+<div class="glass-panel p-10 relative">
+<span class="material-symbols-outlined text-tertiary/20 text-[80px] absolute top-4 left-4">format_quote</span>
+<p class="font-body-md text-body-md italic text-on-surface leading-relaxed relative z-10 mb-8">
+                            "Korea Velocity превзошли мои ожидания. Весь процесс от подбора Genesis G80 до получения ключей в Бишкеке занял всего 15 дней. Абсолютная прозрачность и премиальный сервис."
+                        </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-tertiary rounded-full flex items-center justify-center font-bold text-on-tertiary">АМ</div>
+<div>
+<p class="font-label-sm text-label-sm font-bold text-on-surface">Артур Маратов</p>
+<p class="font-label-sm text-[10px] text-on-surface-variant uppercase">Предприниматель</p>
+</div>
+</div>
+</div>
+<div class="glass-panel p-10 relative">
+<span class="material-symbols-outlined text-tertiary/20 text-[80px] absolute top-4 left-4">format_quote</span>
+<p class="font-body-md text-body-md italic text-on-surface leading-relaxed relative z-10 mb-8">
+                            "Заказывал электромобиль. Ребята помогли с таможней и объяснили все нюансы эксплуатации. Машина приехала в идеальном состоянии. Рекомендую всем, кто ценит свое время."
+                        </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center font-bold text-tertiary border border-tertiary">ЕК</div>
+<div>
+<p class="font-label-sm text-label-sm font-bold text-on-surface">Елена Ким</p>
+<p class="font-label-sm text-[10px] text-on-surface-variant uppercase">Инвестор</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contacts -->
+<section class="py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid md:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-display-lg text-headline-lg text-on-surface mb-8">Connect With Us</h2>
+<div class="space-y-8">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-tertiary">location_on</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface font-bold uppercase tracking-widest mb-1">Headquarters</p>
+<p class="font-body-md text-body-md text-on-surface-variant">пр. Чуй 126, Бишкек, Кыргызстан</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-tertiary">call</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface font-bold uppercase tracking-widest mb-1">Direct Line</p>
+<p class="font-body-md text-body-md text-on-surface-variant">+996 555 000 000</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-tertiary">mail</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface font-bold uppercase tracking-widest mb-1">Intelligence</p>
+<p class="font-body-md text-body-md text-on-surface-variant">info@koreavelocity.kg</p>
+</div>
+</div>
+</div>
+<div class="flex gap-4 mt-12">
+<a class="w-10 h-10 glass-panel rounded-full flex items-center justify-center hover:bg-tertiary hover:text-on-tertiary transition-all" href="#">
+<span class="material-symbols-outlined text-[18px]">public</span>
+</a>
+<a class="w-10 h-10 glass-panel rounded-full flex items-center justify-center hover:bg-tertiary hover:text-on-tertiary transition-all" href="#">
+<span class="material-symbols-outlined text-[18px]">share</span>
+</a>
+</div>
+</div>
+<div class="h-[400px] rounded-2xl overflow-hidden glass-panel grayscale contrast-125 border border-white/5">
+<div class="w-full h-full bg-surface-container" data-location="Bishkek" style="">
+<!-- Integrated Map Placeholder with specific aesthetic -->
+<div class="w-full h-full flex items-center justify-center relative bg-[url('https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&amp;w=1200&amp;auto=format&amp;fit=crop')] bg-cover">
+<div class="absolute inset-0 bg-background/60"></div>
+<div class="relative z-10 text-center">
+<span class="material-symbols-outlined text-tertiary text-[64px] neon-glow rounded-full p-4 mb-4">location_searching</span>
+<p class="font-label-sm text-label-sm font-bold tracking-[0.3em] uppercase">Bishkek Base Operations</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<foote class="bg-surface-container-lowest border-t border-white/5">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-12 max-w-container-max mx-auto gap-gutter">
+<div class="flex items-center gap-4">
+<img alt="Logo" class="h-8 w-8 object-contain opacity-50 grayscale" src="data:image/png;base64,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"/>
+<span class="font-display-lg text-headline-lg-mobile font-bold text-on-surface">KOREA VELOCITY</span>
+</div>
+<div class="flex gap-gutter">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-colors duration-300" href="#">Fleet</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-colors duration-300" href="#">Logistics</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-colors duration-300" href="#">Insurance</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-colors duration-300" href="#">Support</a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 KOREA VELOCITY LOGISTICS. ALL RIGHTS RESERVED.</p>
+</div>
+</foote>
+
+
+
+</body></html>
+</body>
+</html>
